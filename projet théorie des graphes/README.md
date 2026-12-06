@@ -1,91 +1,91 @@
-# Optimisation de collecte des déchets par théorie des graphes
+# Optimizing waste collection with graph theory
 
-Projet Java réalisé dans le cadre d'un module de théorie des graphes. L'objectif est de modéliser une commune sous forme de graphe afin d'optimiser les tournées de collecte des déchets, la gestion des points de collecte et la planification des passages par secteur.
+A Java project for a graph theory course. It models a town as a graph to optimize waste collection routes, manage pickup points, and schedule collections by district.
 
-## Objectifs du projet
+## Project objectives
 
-Le programme permet de travailler sur plusieurs problématiques classiques de théorie des graphes appliquées à un cas concret :
+The program applies several classic graph theory problems to municipal waste collection:
 
-- représentation d'un réseau routier sous forme de graphe pondéré ;
-- recherche d'itinéraires de collecte ;
-- étude de tournées eulériennes selon différents types de rues ;
-- optimisation de passages par points de collecte ;
-- planification des jours de collecte par coloration de graphes.
+- Representing a road network as a weighted graph
+- Finding collection routes
+- Studying Eulerian tours for different street configurations
+- Optimizing routes between collection points
+- Scheduling collection days using graph coloring
 
-## Fonctionnalités principales
+## Main features
 
-### Thème 1 — Itinéraires et tournées
+### Part 1 — Routes and tours
 
-- Chargement d'un réseau routier depuis des fichiers de test.
-- Calcul d'itinéraires de collecte.
-- Étude de cas non orientés, orientés et mixtes.
-- Utilisation d'approches liées aux graphes eulériens.
+- Load a road network from test files.
+- Calculate collection routes.
+- Explore undirected, directed, and mixed networks.
+- Apply algorithms based on Eulerian graphs.
 
-### Thème 2 — Optimisation des points de collecte
+### Part 2 — Optimizing visits to collection points
 
-- Approche du plus proche voisin.
-- Approche par arbre couvrant de poids minimum (MST).
-- Découpage des tournées selon des contraintes de capacité.
+- Use a nearest-neighbor approach.
+- Apply a minimum spanning tree (MST) approach.
+- Split tours according to capacity constraints.
 
-### Thème 3 — Planification des secteurs
+### Part 3 — District scheduling
 
-- Modélisation de secteurs communaux.
-- Application d'une coloration de graphe.
-- Planification de passages en évitant que deux secteurs voisins soient collectés le même jour.
+- Model municipal districts.
+- Apply graph coloring.
+- Schedule collections so neighboring districts have different collection days.
 
-## Technologies utilisées
+## Technologies and methods
 
 - Java
-- Programmation orientée objet
-- Console Java
-- Algorithmes de graphes
+- Object-oriented programming
+- Java console interface
+- Graph algorithms
 
-## Structure du projet
+## Project structure
 
 ```text
 collecte-dechets-graphes-java/
-├── data/                  # Fichiers de test et données utilisées par le programme
-├── docs/                  # Notes complémentaires
-├── src/main/java/         # Code source Java
-│   ├── graphe/            # Classes principales du graphe
-│   ├── theme1/            # Itinéraires et tournées
-│   ├── theme2/            # MST et plus proche voisin
-│   ├── theme3/            # Coloration et secteurs
-│   ├── Scenario/          # Menus et scénarios d'exécution
-│   ├── UtilisateurP/      # Gestion côté utilisateur
-│   └── Main.java          # Point d'entrée du programme
+├── data/                  # Test files and program input
+├── docs/                  # Additional notes
+├── src/main/java/         # Java source code
+│   ├── graphe/            # Core graph classes
+│   ├── theme1/            # Routes and tours
+│   ├── theme2/            # MST and nearest neighbor
+│   ├── theme3/            # Graph coloring and districts
+│   ├── Scenario/          # Menus and run scenarios
+│   ├── UtilisateurP/      # User operations
+│   └── Main.java          # Program entry point
 ├── .gitignore
-├── compile_and_run.bat    # Lancement rapide sous Windows
-├── compile_and_run.sh     # Lancement rapide sous Linux/macOS
+├── compile_and_run.bat    # Windows quick start
+├── compile_and_run.sh     # Linux/macOS quick start
 └── README.md
 ```
 
-## Lancer le projet
+## Run the project
 
-### Méthode simple sous Windows
+### Quick start on Windows
 
-Double-cliquer sur :
+Double-click the following file:
 
 ```text
 compile_and_run.bat
 ```
 
-Ou exécuter dans un terminal :
+Or run it from a terminal:
 
 ```bash
 compile_and_run.bat
 ```
 
-### Méthode manuelle
+### Manual build and launch
 
-Depuis la racine du projet :
+From the project directory, run:
 
 ```bash
 javac -encoding UTF-8 -d out $(find src/main/java -name "*.java")
 java -cp out Main
 ```
 
-Sous Windows PowerShell :
+In Windows PowerShell, run:
 
 ```powershell
 Get-ChildItem -Recurse src/main/java -Filter *.java | ForEach-Object { $_.FullName } > sources.txt
@@ -94,26 +94,26 @@ java -cp out Main
 Remove-Item sources.txt
 ```
 
-## Données de test
+## Test data
 
-Les fichiers utilisés par le programme sont placés dans le dossier `data/`. Ils contiennent notamment :
+The `data/` directory contains the program’s input files, including:
 
-- les rues et distances ;
-- les points de collecte ;
-- les contenances ;
-- les tournées de test ;
-- les communes et secteurs utilisés pour la planification.
+- Streets and distances
+- Collection points
+- Capacities
+- Test tours
+- Towns and districts used for scheduling
 
-## Compétences mises en avant
+## Skills demonstrated
 
-- Modélisation d'un problème réel sous forme de graphe.
-- Implémentation d'algorithmes en Java.
-- Manipulation de fichiers de données.
-- Programmation orientée objet.
-- Analyse de complexité et comparaison d'approches algorithmiques.
-- Construction d'un programme console structuré avec plusieurs scénarios.
+- Modeling a real-world problem as a graph
+- Implementing algorithms in Java
+- Working with data files
+- Object-oriented programming
+- Analyzing complexity and comparing algorithms
+- Structuring a console application with multiple scenarios
 
-## Exemple de description pour un CV
+## Sample résumé entry
 
-**Projet Java — Optimisation de collecte des déchets par théorie des graphes**  
-Modélisation d'un réseau routier en graphe pondéré, calcul de tournées de collecte, utilisation d'algorithmes eulériens, MST, plus proche voisin et coloration de graphes pour la planification des passages.
+**Java project — Optimizing waste collection with graph theory**
+Modeled a road network as a weighted graph and calculated collection tours using Eulerian algorithms, minimum spanning trees, and nearest-neighbor methods. Used graph coloring to schedule pickups.
